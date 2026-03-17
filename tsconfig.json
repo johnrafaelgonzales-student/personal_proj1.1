@@ -4,7 +4,11 @@
     // Specifies the JavaScript version to target during compilation.
     "target": "ES2017",
     // A list of library files to be included in the compilation.
-    "lib": ["dom", "dom.iterable", "esnext"],
+    "lib": [
+      "dom",
+      "dom.iterable",
+      "esnext"
+    ],
     // Allows JavaScript files to be imported into TypeScript files.
     "allowJs": true,
     // Skips type checking of all declaration files (*.d.ts).
@@ -35,11 +39,21 @@
     ],
     // Defines path aliases for easier imports.
     "paths": {
-      "@/*": ["./src/*"]
+      "@/*": [
+        "./src/*"
+      ]
     }
   },
   // Specifies the files to be included in the compilation.
-  "include": ["next-env.d.ts", "**/*.ts", "**/*.tsx", ".next/types/**/*.ts"],
+  "include": [
+    "next-env.d.ts",
+    "**/*.ts",
+    "**/*.tsx",
+    ".next/types/**/*.ts",
+    ".next/dev/types/**/*.ts"
+  ],
   // Specifies the files to be excluded from the compilation.
-  "exclude": ["node_modules"]
+  "exclude": [
+    "node_modules"
+  ]
 }
